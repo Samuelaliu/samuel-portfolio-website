@@ -2,6 +2,8 @@
   --text-color: #1a1c20;
   --link-color: #4a76ee;
   --background-color: #eeeff1;
+  --light-color: #f7f8fa;
+  --dark-color: #121416;  
 }
 
 * {
@@ -154,46 +156,110 @@ nav .right a span {
   font-size: 18px;
 }
 
-/* SECTION 3: Testimony */
-.testimony-section {
-  padding: 0 50px;
-  margin-bottom: 100px;
-}
-
-.testimony-section h2 {
-  font-size: 35px;
-  margin-bottom: 30px;
-}
-
-.testimony-section .group {
+/* Projects Section */
+.projects-section {
+  background-color: var(--light-color);
   display: flex;
-  align-items: center;
-  gap: 50px;
+  justify-content: center;
+  padding-top: 40px;
+  padding-bottom: 60px;
 }
 
-.testimony-section .group .person-details {
+.projects-section .text {
   text-align: center;
-  flex: 2;
+  margin-bottom: 20px;
 }
 
-.testimony-section .group .person-details img {
-  width: 200px;
-  aspect-ratio: 1 / 1;
+.projects-section h2 {
+   text-align: center;
+  font-size: 35px;
+}
+.projects-section .projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.projects-section .project-card {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.projects-section .project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.projects-section .project-image {
+  height: 200px;
+  overflow: hidden;
+}
+
+.projects-section .project-image img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  border-radius: 50%;
-  margin-bottom: 10px;
+  transition: transform 0.5s;
 }
 
-.testimony-section .group .person-details p {
+.projects-section .project-card:hover .project-image img {
+  transform: scale(1.05);
+}
+
+.projects-section .project-content {
+  padding: 1.5rem;
+}
+
+.projects-section .project-content h3 {
+  margin-bottom: 0.5rem;
+  color: var(--dark-color);
+}
+
+.projects-section .project-content p {
+  margin-bottom: 1rem;
+  color: var(--gray-color);
+  font-size: 0.9rem;
+}
+
+.projects-section .project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.projects-section .project-tech span {
+  padding: 0.25rem 0.75rem;
+  background-color: var(--light-color);
+  color: var(--primary-color);
+  border-radius: 20px;
+  font-size: 0.8rem;
   font-weight: 600;
 }
 
-.testimony-section .group .person-details p:last-child {
-  font-weight: normal;
+.projects-section .project-links {
+  display: flex;
+  gap: 1rem;
 }
 
-.testimony-section .group .text {
-  flex: 8;
+.projects-section .project-links a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--link-color);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  transition: background-color 0.3s;
+}
+
+.projects-section .project-links a:hover {
+  background-color: var(--text-color);
 }
 
 /* SECTION 4: Contact */
